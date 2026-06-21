@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Selected projects — web apps, interfaces, and full stack work.">
+    <title>Projects — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="page-bg" aria-hidden="true"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">Port<span>folio</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button type="button" class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+    <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+    <main class="projects-section">
+        <div class="projects-header">
+            <h1>Selected <span class="gradient-text">projects</span></h1>
+            <p>Recent work spanning product UI, APIs, and full stack delivery.</p>
+        </div>
+
+        <div class="projects-grid">
+            <article class="project-card">
+                <div class="project-image">
+                    <img src="sneakerwebsite.png" alt="E-commerce platform preview">
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="https://github.com/Aayushrai001/SneakerWebsite" aria-label="Source code"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Sneaker E-commerce platform</h3>
+                    <p>Full-stack store with auth, catalog, admin, and payment integration.</p>
+                    <div class="project-tags">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-image">
+                    <img src="https://via.placeholder.com/400x300/121820/a78bfa?text=Tasks" alt="Task app preview">
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="#" aria-label="Source code"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Task management app</h3>
+                    <p>Collaborative tasks with real-time updates and team workspaces.</p>
+                    <div class="project-tags">
+                        <span>Vue.js</span>
+                        <span>Firebase</span>
+                        <span>Tailwind</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-image">
+                    <img src="https://via.placeholder.com/400x300/121820/34d399?text=Portfolio" alt="Portfolio site preview">
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="#" aria-label="Source code"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Portfolio website</h3>
+                    <p>Fast, responsive marketing site with a cohesive visual system.</p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div class="cta-section">
+            <h2>Have a project in mind?</h2>
+            <p>Tell me about your goals, timeline, and stack — I’ll respond with next steps.</p>
+            <a href="contact.html" class="btn primary">Get in touch</a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/dashboard" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="fab fa-x-twitter"></i></a>
+        </div>
+        <p>&copy; 2026 Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

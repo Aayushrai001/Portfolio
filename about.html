@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About — background, skills, and professional experience.">
+    <title>About — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="page-bg" aria-hidden="true"></div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">Port<span>folio</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button type="button" class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+    <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+    <main class="about-section">
+        <div class="about-content">
+            <h1>About <span class="gradient-text">me</span></h1>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Hello! I'm a full stack developer with a strong eye for design and a focus on shipping reliable, user-centered products. I care about clear code, measurable performance, and interfaces that feel intentional.</p>
+
+                    <h2>My journey</h2>
+                    <p>Curiosity about how the web works led me deep into programming — from first static pages to full applications. Along the way I learned that great software sits at the intersection of engineering rigor and empathetic design.</p>
+
+                    <h2>What I do</h2>
+                    <ul class="skills-list">
+                        <li><i class="fas fa-check"></i> Front-end development (HTML, CSS, JavaScript)</li>
+                        <li><i class="fas fa-check"></i> Back-end development (Node.js, Python)</li>
+                        <li><i class="fas fa-check"></i> UI/UX and design systems</li>
+                        <li><i class="fas fa-check"></i> Responsive, accessible interfaces</li>
+                        <li><i class="fas fa-check"></i> Database design &amp; integration</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="shape">
+                        <img src="myimage.jpg" alt="Portrait" class="myimages" width="360" height="360" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="timeline-section">
+        <h2>Experience</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>Senior Web Developer</h3>
+                    <p class="timeline-date">2022 — Present</p>
+                    <p>Leading delivery of enterprise web applications and mentoring junior developers.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>Web Developer</h3>
+                    <p class="timeline-date">2020 — 2022</p>
+                    <p>Built and maintained client sites and internal tools across the full stack.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>Junior Developer</h3>
+                    <p class="timeline-date">2018 — 2020</p>
+                    <p>Foundational years: shipping features, learning patterns, and leveling up with every release.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/dashboard" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="fab fa-x-twitter"></i></a>
+        </div>
+        <p>&copy; 2026 Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
